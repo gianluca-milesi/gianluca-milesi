@@ -1,8 +1,6 @@
 
 # Full Stack Developer
 
----
-
 ## 👨‍💻 Technologies and Tools
 
 ### Frontend
@@ -44,15 +42,11 @@
   <img src="https://devicons.io/devicons/icons/figma.svg" width="45" height="45" alt="Figma"/>
 </p>
 
----
-
 ## 🎵 Music Production
 
 my own beats website
 
 [![Website](https://img.shields.io/badge/MANPIETRO.COM-black?style=for-the-badge)](https://manpietro.com/)
-
----
 
 ## ⚡️ Where to find me
 
